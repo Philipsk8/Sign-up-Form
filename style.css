@@ -1,0 +1,68 @@
+@font-face {
+    font-family: "Norse Bold";
+    src: url("Norsebold.otf") format("opentype");
+    font-weight: bold;
+    font-style: normal;
+  }
+
+/* Layer 1: The green leaves background photo */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .container {
+    display: flex;       /* Places .sidebar and .main-content side-by-side */
+    min-height: 100vh;   /* Stretches both columns to the full height of the screen */
+    width: 100%;
+  }
+  
+  .sidebar {
+    flex: 0 0 37%;       /* Locks sidebar width to 37% on the left */
+    background-image: url("halie-west-25xggax4bSA-unsplash.jpg"); /* Match your leaves image filename */
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  
+  .logo-banner {
+    margin-top: 22vh;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 12px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  .logo-img {
+    height: 95px;
+    width: auto;
+  }
+  
+  .logo-text {
+    font-family: "Norse Bold", sans-serif;
+    font-size: 5rem;
+    color: #ffffff;
+    line-height: 1;
+  }
+  
+  .photo-credit {
+    text-align: center;
+    color: rgba(255, 255, 255, 0.85);
+    font-size: 0.8rem;
+    padding-bottom: 14px;
+  }
+  
+  .photo-credit a {
+    color: inherit;
+  }
+  
+  .main-content {
+    flex: 1;             /* Takes up the remaining 63% on the right */
+    background-color: #f9fafb;
+  }
