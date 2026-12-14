@@ -158,3 +158,13 @@
   .login-prompt a:hover {
     text-decoration: underline;
   }
+  .error-message {
+    font-size: 0.75rem;
+    color: #dc2626;
+    min-height: 1rem;
+  }
+  
+
+  .form-group input.mismatch {
+    border-color: #dc2626;
+  }
